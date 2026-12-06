@@ -1,0 +1,6 @@
+,roc_auc,roc_auc,brier,brier,bal_acc_thr05,bal_acc_thr05,bal_acc_thr_prev,bal_acc_thr_prev
+,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,
+Majority,0.5,0.0,0.321,0.007,0.5,0.0,0.5,0.0
+Logistic,0.763,0.058,0.178,0.023,0.663,0.07,0.699,0.061
+TabPFN,0.797,0.051,0.167,0.021,0.663,0.06,0.729,0.049

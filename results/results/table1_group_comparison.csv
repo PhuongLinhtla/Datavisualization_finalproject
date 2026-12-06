@@ -1,0 +1,12 @@
+variable,type,survived,died,p_value,p_holm
+age,continuous,60.00 [50.00-65.00],65.00 [55.00-75.00],<0.001,0.002
+creatinine_phosphokinase,continuous,245.00 [109.00-582.00],259.00 [128.75-582.00],0.684,1.000
+ejection_fraction,continuous,38.00 [35.00-45.00],30.00 [25.00-38.00],<0.001,<0.001
+platelets,continuous,263000.00 [219500.00-302000.00],258500.00 [197500.00-311000.00],0.426,1.000
+serum_creatinine,continuous,1.00 [0.90-1.20],1.30 [1.08-1.90],<0.001,<0.001
+serum_sodium,continuous,137.00 [135.50-140.00],135.50 [133.00-138.25],<0.001,0.002
+anaemia,binary,40.9%,47.9%,0.307,1.000
+diabetes,binary,41.9%,41.7%,1.000,1.000
+high_blood_pressure,binary,32.5%,40.6%,0.214,1.000
+sex,binary,65.0%,64.6%,1.000,1.000
+smoking,binary,32.5%,31.2%,0.932,1.000

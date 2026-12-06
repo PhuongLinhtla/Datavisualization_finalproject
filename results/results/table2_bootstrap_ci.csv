@@ -1,0 +1,7 @@
+quantity,estimate,ci_low,ci_high
+AUC Logistic,0.764,0.704,0.823
+AUC TabPFN,0.795,0.741,0.846
+Delta AUC (TabPFN - Logistic),0.031,-0.002,0.063
+Brier Logistic,0.176,0.152,0.201
+Brier TabPFN,0.165,0.143,0.188
+Delta Brier (TabPFN - Logistic),-0.011,-0.022,0.0
